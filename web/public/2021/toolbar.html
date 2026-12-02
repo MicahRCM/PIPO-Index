@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <link href="https://fonts.googleapis.com/css?family=Lora:400,400i,700,700i|Source+Code+Pro:200,400,700|Source+Sans+Pro:300,300i,400,400i,600,600i,700,700i" rel="stylesheet">
+    <title>Higher Ed Labs</title>
+    <link rel="shortcut icon" type="image/jpg" href="./assets/bullet_logo.png" />
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.6.3/css/all.css" integrity="sha384-UHRtZLI+pbxtHCWp1t77Bi1L4ZtiqrqD80Kn4Z8NTSRyMA2Fd33n5dQ8lWUE00s/" crossorigin="anonymous">
+    <link rel="stylesheet" type="text/css" href="./css/toolbar.css">
+</head>
+
+<body>
+    <div id="header">
+        <div class="globalContainer">
+            <div class="logoContainer">
+                <a href="./index.html">
+                    <img src="./assets/logo.png" class="logoImg">
+                </a>
+            </div>
+            <div class="navbar">
+                <div class="navbarItemContainer" id="dataDrop_1">
+                    <a class="navbarItem" href="./blog.html">
+                        <span class="navbarItemText"> LAB NOTEBOOK </span>
+                    </a>
+                </div>
+                <div class="navbarItemContainer" onclick="showDrop(`toolDrop`)" id="toolDrop_1">
+                    <a class="navbarItem" href="#">
+                        <span class="navbarItemText"> TOOLS </span>
+                    </a>
+                </div>
+                <div class="navbarItemContainer" id="researchDrop_1">
+                    <a class="navbarItem" href="./key-resources.html">
+                        <span class="navbarItemText"> RESOURCES </span>
+                    </a>
+                </div>
+                <div class="navbarItemContainer" id="aboutDrop_1">
+                    <a class="navbarItem" href="./about.html">
+                        <span class="navbarItemText"> ABOUT </span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="headerDrop" id="headerDrop">
+        <div class="dropContent" id="dataDrop">
+        </div>
+        <div class="dropContent" id="toolDrop">
+            <div class="dropCol">
+                <div class="dropContainer" onclick="window.open(`./VAI.html`, `_self`)">
+                    <div class="dropItem">
+                        <span class="dropText"> Value-Added Index (VAI) </span>
+                    </div>
+                    <div class="dropDesc_C">
+                        <span class="dropDesc"> Index of performance for value-added retention and graduation </span>
+                    </div>
+                </div>
+                <div class="dropContainer" onclick="window.open(`./CAS.html`, `_self`)">
+                    <div class="dropItem">
+                        <span href="#" class="dropText"> Cost After Scholarship (CAS) </span>
+                    </div>
+                    <div class="dropDesc_C">
+                        <span class="dropDesc"> Cost of schools after accounting for need and merit-based scholarships </span>
+                    </div>
+                </div>
+            </div>
+            <div class="dropCol">
+                <div class="dropContainer" onclick="window.open(`./VAM.html`, `_self`)">
+                    <div class="dropItem">
+                        <span href="#" class="dropText"> Value-Added Matrix (VAM) </span>
+                    </div>
+                    <div class="dropDesc_C">
+                        <span class="dropDesc"> Plotting performance of all the schools for value-added retention and graduation </span>
+                    </div>
+                </div>
+                <div class="dropContainer" onclick="window.open(`./VAC.html`, `_self`)">
+                    <div class="dropItem">
+                        <span href="#" class="dropText"> Value-Added and Cost (VAC) </span>
+                    </div>
+                    <div class="dropDesc_C">
+                        <span class="dropDesc"> Comparison of Value-Added score and cost of schools </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="dropContent" id="researchDrop">
+        </div>
+        <div class="dropContent" id="aboutDrop">
+        </div>
+        <div class="makeOpaque"> </div>
+    </div>
+    </div>
+    <script type="text/javascript" src="./js/toolbar.js"></script>
+</body>
+
+</html>
